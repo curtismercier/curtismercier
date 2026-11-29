@@ -138,36 +138,38 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 *Auto-pulled from public GitHub activity. Refreshes every 6 hours.*
 
 <!-- HIGHLIGHTS:START -->
-🏷️ Tagged [`v0.42.1`](https://github.com/meetsoma/soma-beta/releases/tag/v0.42.1) on `meetsoma/soma-beta` · <sub>2026-07-31</sub>
+🏷️ Tagged [`v0.42.2`](https://github.com/meetsoma/soma-beta/releases/tag/v0.42.2) on `meetsoma/soma-beta` · <sub>2026-10-29</sub>
 
 📦 Published [`meetsoma@0.31.0`](https://www.npmjs.com/package/meetsoma) to npm · <sub>2026-06-11</sub>
 
-🏷️ Tagged [`v0.1.1`](https://github.com/curtismercier/prism/releases/tag/v0.1.1) on `curtismercier/prism` · <sub>2026-05-14</sub>
+🏷️ Tagged [`family-v0.4`](https://github.com/curtismercier/protocols/releases/tag/family-v0.4) on `curtismercier/protocols` · <sub>2026-05-12</sub>
 
 🏷️ Tagged [`skill-forge-v1.0.0`](https://github.com/curtismercier/skill-forge/releases/tag/skill-forge-v1.0.0) on `curtismercier/skill-forge` · <sub>2026-04-17</sub>
 
-🏷️ Tagged [`v0.1.0`](https://github.com/curtismercier/protocols/releases/tag/v0.1.0) on `curtismercier/protocols` · <sub>2026-03-09</sub>
+🔀 Opened PR [#9](https://github.com/curtismercier/keel/pull/9) on `curtismercier/keel` — **feat(export): third layer — public-process, the shown work** `+139 -29` across 8 files
+
+🔀 Opened PR [#32](https://github.com/meetsoma/community/pull/32) on `meetsoma/community` — **fix(scrub): session ids leave the published hub, and the scanner now catches them** `+48 -28` across 13 files
 <!-- HIGHLIGHTS:END -->
 
 <details>
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
-⭐ Starred [`semantica-agi/semantica`](https://github.com/semantica-agi/semantica)
+⭐ Starred [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)
 
-⭐ Starred [`Kitsun3Sec/Pentest-Cheat-Sheets`](https://github.com/Kitsun3Sec/Pentest-Cheat-Sheets)
+⭐ Starred [`openvinotoolkit/openvino`](https://github.com/openvinotoolkit/openvino)
 
-⭐ Starred [`devanshbatham/FavFreak`](https://github.com/devanshbatham/FavFreak)
+⭐ Starred [`elementalsouls/Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter)
 
-⭐ Starred [`qaz69s/panda-zig`](https://github.com/qaz69s/panda-zig)
+⭐ Starred [`HKUDS/CLI-Anything`](https://github.com/HKUDS/CLI-Anything)
 
-⭐ Starred [`block/buzz`](https://github.com/block/buzz)
+⭐ Starred [`shobhit99/SuperIsland`](https://github.com/shobhit99/SuperIsland)
 
-⭐ Starred [`SinanTufekci/agent-intern`](https://github.com/SinanTufekci/agent-intern)
+⭐ Starred [`cursor/plugins`](https://github.com/cursor/plugins)
 
-⭐ Starred [`jamiepine/voicebox`](https://github.com/jamiepine/voicebox)
+⭐ Starred [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable)
 
-⭐ Starred [`Piebald-AI/tweakcc`](https://github.com/Piebald-AI/tweakcc)
+⭐ Starred [`Immortal-Protocols/lastbook`](https://github.com/Immortal-Protocols/lastbook)
 <!-- OTHER:END -->
 
 </details>
