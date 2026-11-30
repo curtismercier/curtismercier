@@ -155,6 +155,8 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
+⭐ Starred [`awesome-opencode/awesome-opencode`](https://github.com/awesome-opencode/awesome-opencode)
+
 ⭐ Starred [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)
 
 ⭐ Starred [`openvinotoolkit/openvino`](https://github.com/openvinotoolkit/openvino)
@@ -168,8 +170,6 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 ⭐ Starred [`cursor/plugins`](https://github.com/cursor/plugins)
 
 ⭐ Starred [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable)
-
-⭐ Starred [`Immortal-Protocols/lastbook`](https://github.com/Immortal-Protocols/lastbook)
 <!-- OTHER:END -->
 
 </details>
