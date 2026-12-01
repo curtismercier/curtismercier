@@ -155,6 +155,10 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
+⭐ Starred [`tickernelz/opencode-mem`](https://github.com/tickernelz/opencode-mem)
+
+⭐ Starred [`jcarlosrodicio/opencode-agent-orchestration-kit`](https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit)
+
 ⭐ Starred [`awesome-opencode/awesome-opencode`](https://github.com/awesome-opencode/awesome-opencode)
 
 ⭐ Starred [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)
@@ -166,10 +170,6 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 ⭐ Starred [`HKUDS/CLI-Anything`](https://github.com/HKUDS/CLI-Anything)
 
 ⭐ Starred [`shobhit99/SuperIsland`](https://github.com/shobhit99/SuperIsland)
-
-⭐ Starred [`cursor/plugins`](https://github.com/cursor/plugins)
-
-⭐ Starred [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable)
 <!-- OTHER:END -->
 
 </details>
