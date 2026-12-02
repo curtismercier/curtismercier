@@ -155,21 +155,21 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
-⭐ Starred [`tickernelz/opencode-mem`](https://github.com/tickernelz/opencode-mem)
+⭐ Starred [`google-antigravity/antigravity-sdk-python`](https://github.com/google-antigravity/antigravity-sdk-python)
 
-⭐ Starred [`jcarlosrodicio/opencode-agent-orchestration-kit`](https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit)
+⭐ Starred [`google/skills`](https://github.com/google/skills)
 
-⭐ Starred [`awesome-opencode/awesome-opencode`](https://github.com/awesome-opencode/awesome-opencode)
+⭐ Starred [`googleapis/mcp-toolbox`](https://github.com/googleapis/mcp-toolbox)
 
-⭐ Starred [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)
+⭐ Starred [`googleapis/go-genai`](https://github.com/googleapis/go-genai)
 
-⭐ Starred [`openvinotoolkit/openvino`](https://github.com/openvinotoolkit/openvino)
+⭐ Starred [`googleapis/repo-automation-bots`](https://github.com/googleapis/repo-automation-bots)
 
-⭐ Starred [`elementalsouls/Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter)
+⭐ Starred [`googleapis/google-cloud-rust`](https://github.com/googleapis/google-cloud-rust)
 
-⭐ Starred [`HKUDS/CLI-Anything`](https://github.com/HKUDS/CLI-Anything)
+⭐ Starred [`googleapis/googleapis`](https://github.com/googleapis/googleapis)
 
-⭐ Starred [`shobhit99/SuperIsland`](https://github.com/shobhit99/SuperIsland)
+⭐ Starred [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli)
 <!-- OTHER:END -->
 
 </details>
