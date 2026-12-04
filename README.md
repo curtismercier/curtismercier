@@ -151,6 +151,10 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
+⭐ Starred [`saphid/secret-drop`](https://github.com/saphid/secret-drop)
+
+⭐ Starred [`saphid/chromium-webxr-steam-frame`](https://github.com/saphid/chromium-webxr-steam-frame)
+
 ⭐ Starred [`google-antigravity/antigravity-sdk-python`](https://github.com/google-antigravity/antigravity-sdk-python)
 
 ⭐ Starred [`google/skills`](https://github.com/google/skills)
@@ -162,10 +166,6 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 ⭐ Starred [`googleapis/repo-automation-bots`](https://github.com/googleapis/repo-automation-bots)
 
 ⭐ Starred [`googleapis/google-cloud-rust`](https://github.com/googleapis/google-cloud-rust)
-
-⭐ Starred [`googleapis/googleapis`](https://github.com/googleapis/googleapis)
-
-⭐ Starred [`google-gemini/gemini-cli`](https://github.com/google-gemini/gemini-cli)
 <!-- OTHER:END -->
 
 </details>
