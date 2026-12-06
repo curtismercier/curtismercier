@@ -151,6 +151,8 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
+⭐ Starred [`sindresorhus/type-fest`](https://github.com/sindresorhus/type-fest)
+
 ⭐ Starred [`saphid/secret-drop`](https://github.com/saphid/secret-drop)
 
 ⭐ Starred [`saphid/chromium-webxr-steam-frame`](https://github.com/saphid/chromium-webxr-steam-frame)
@@ -164,8 +166,6 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 ⭐ Starred [`googleapis/go-genai`](https://github.com/googleapis/go-genai)
 
 ⭐ Starred [`googleapis/repo-automation-bots`](https://github.com/googleapis/repo-automation-bots)
-
-⭐ Starred [`googleapis/google-cloud-rust`](https://github.com/googleapis/google-cloud-rust)
 <!-- OTHER:END -->
 
 </details>
