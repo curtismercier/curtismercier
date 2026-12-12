@@ -151,6 +151,8 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 <summary><sub>other activity</sub></summary>
 
 <!-- OTHER:START -->
+⭐ Starred [`kjj6198/agent-sandbox`](https://github.com/kjj6198/agent-sandbox)
+
 ⭐ Starred [`sindresorhus/type-fest`](https://github.com/sindresorhus/type-fest)
 
 ⭐ Starred [`saphid/secret-drop`](https://github.com/saphid/secret-drop)
@@ -164,8 +166,6 @@ Twelve open specs for agent memory, architecture, and identity. Born from buildi
 ⭐ Starred [`googleapis/mcp-toolbox`](https://github.com/googleapis/mcp-toolbox)
 
 ⭐ Starred [`googleapis/go-genai`](https://github.com/googleapis/go-genai)
-
-⭐ Starred [`googleapis/repo-automation-bots`](https://github.com/googleapis/repo-automation-bots)
 <!-- OTHER:END -->
 
 </details>
